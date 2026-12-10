@@ -1,0 +1,171 @@
+Family	Candidate label	Gene ID	Chromosome	Detection status	Mean zFPKM
+Anthocyanin-associated structural	CHS1	IHE45_10G004500	10	Detected	2.2166
+Anthocyanin-associated structural	PAL1	IHE45_02G097400	2	Detected	2.1508
+Anthocyanin-associated structural	F3H1	IHE45_11G053100	11	Detected	1.9235
+Anthocyanin-associated structural	F3′5′H3	IHE45_07G076100	7	Detected	1.7713
+Anthocyanin-associated structural	C4H1	IHE45_07G099300	7	Detected	1.5583
+Anthocyanin-associated structural	F3′5′H4	IHE45_07G076000	7	Detected	1.5101
+Anthocyanin-associated structural	4CL2	IHE45_16G008100	16	Detected	1.3234
+Anthocyanin-associated structural	4CL3	IHE45_16G008100	16	Detected	1.3234
+Anthocyanin-associated structural	F3′H9	IHE45_13G018800	13	Detected	0.8510
+Anthocyanin-associated structural	DFR1	IHE45_20G036300	20	Detected	0.8475
+Anthocyanin-associated structural	PAL6	IHE45_14G003800	14	Detected	0.7747
+Anthocyanin-associated structural	4CL1	IHE45_16G050500	16	Detected	0.6394
+Anthocyanin-associated structural	DFR2	IHE45_20G036200	20	Detected	0.1791
+Anthocyanin-associated structural	DFR3	IHE45_20G036200	20	Detected	0.1791
+Anthocyanin-associated structural	C4H2	IHE45_12G060300	12	Detected	0.1377
+Anthocyanin-associated structural	F3′H32	IHE45_18G078500	18	Detected	0.1207
+Anthocyanin-associated structural	F3′H1	IHE45_19G011600	19	Detected	0.0104
+Anthocyanin-associated structural	LAR1	IHE45_19G048600	19	Detected	-0.2462
+Anthocyanin-associated structural	CHS17	IHE45_17G105700	17	Detected	-0.3535
+Anthocyanin-associated structural	DFR13	IHE45_20G036100	20	Detected	-0.3557
+Anthocyanin-associated structural	ANR2	IHE45_19G053900	19	Detected	-0.6060
+Anthocyanin-associated structural	CHS24	IHE45_17G105600	17	Detected	-0.9024
+Anthocyanin-associated structural	PAL3	IHE45_11G103800	11	Detected	-0.9756
+Anthocyanin-associated structural	PAL4	IHE45_01G002900	1	Detected	-1.0506
+Anthocyanin-associated structural	PAL9	IHE45_01G002900	1	Detected	-1.0506
+Anthocyanin-associated structural	4CL4	IHE45_14G063800	14	Detected	-1.0942
+Anthocyanin-associated structural	PAL5	IHE45_14G003900	14	Detected	-1.1172
+Anthocyanin-associated structural	PAL2	IHE45_01G002800	1	Detected	-1.2097
+Anthocyanin-associated structural	CHS21	IHE45_17G104900	17	Detected	-1.4375
+Anthocyanin-associated structural	F3′H10	IHE45_13G018700	13	Detected	-1.6968
+Anthocyanin-associated structural	CHS20	IHE45_17G104700	17	Detected	-1.8655
+Anthocyanin-associated structural	CHS19	IHE45_17G104600	17	Detected	-1.9254
+Anthocyanin-associated structural	CHS16	IHE45_17G105000	17	Detected	-2.0259
+Anthocyanin-associated structural	CHS12	IHE45_17G106900	17	Detected	-2.1266
+Anthocyanin-associated structural	CHS18	IHE45_17G105500	17	Detected	-2.1434
+Anthocyanin-associated structural	F3′5′H1	IHE45_09G028200	9	Detected	-2.2225
+Anthocyanin-associated structural	CHS15	IHE45_05G139300	5	Detected	-2.4683
+Anthocyanin-associated structural	CHS5	IHE45_17G107100	17	Detected	-2.4684
+Anthocyanin-associated structural	F3′5′H5	IHE45_07G076200	7	Detected	-2.6849
+Anthocyanin-associated structural	CHS11	IHE45_17G105200	17	Detected	-2.8545
+Anthocyanin-associated structural	CHS10	IHE45_17G107200	17	Detected	-2.9254
+Anthocyanin-associated structural	ANR1	IHE45_08G041700	8	Not detected	NA
+Anthocyanin-associated structural	C4H3	IHE45_09G001400	9	Not detected	NA
+Anthocyanin-associated structural	CHS13	IHE45_17G105400	17	Not detected	NA
+Anthocyanin-associated structural	CHS2	IHE45_17G105300	17	Not detected	NA
+Anthocyanin-associated structural	CHS22	IHE45_17G104800	17	Not detected	NA
+Anthocyanin-associated structural	CHS3	IHE45_17G106300	17	Not detected	NA
+Anthocyanin-associated structural	CHS4	IHE45_17G106800	17	Not detected	NA
+Anthocyanin-associated structural	CHS6	IHE45_17G106700	17	Not detected	NA
+Anthocyanin-associated structural	CHS7	IHE45_17G106500	17	Not detected	NA
+Anthocyanin-associated structural	CHS8	IHE45_13G078400	13	Not detected	NA
+Anthocyanin-associated structural	CHS9	IHE45_17G105100	17	Not detected	NA
+Anthocyanin-associated structural	F3′5′H2	IHE45_07G076800	7	Not detected	NA
+Anthocyanin-associated structural	F3′5′H23	IHE45_07G077200	7	Not detected	NA
+Anthocyanin-associated structural	F3′5′H6	IHE45_07G076900	7	Not detected	NA
+Anthocyanin-associated structural	F3′H11	IHE45_13G017600	13	Not detected	NA
+Anthocyanin-associated structural	F3′H12	IHE45_13G017700	13	Not detected	NA
+Anthocyanin-associated structural	F3′H13	IHE45_13G018100	13	Not detected	NA
+Anthocyanin-associated structural	F3′H14	IHE45_13G017800	13	Not detected	NA
+Anthocyanin-associated structural	F3′H15	IHE45_13G018400	13	Not detected	NA
+Anthocyanin-associated structural	F3′H16	IHE45_13G018300	13	Not detected	NA
+Anthocyanin-associated structural	F3′H17	IHE45_13G018200	13	Not detected	NA
+Anthocyanin-associated structural	F3′H37	IHE45_13G018600	13	Not detected	NA
+Anthocyanin-associated structural	FNS2-5	IHE45_05G234100	5	Not detected	NA
+Anthocyanin-associated structural	FNS2-6	IHE45_16G092100	16	Not detected	NA
+Anthocyanin-associated structural	PAL7	IHE45_01G003000	1	Not detected	NA
+Anthocyanin-associated structural	PAL8	IHE45_01G003000	1	Not detected	NA
+MYB	MYB091	IHE45_18G108600	18	Detected	1.5520
+MYB	MYB004	IHE45_14G038400	14	Detected	1.1365
+MYB	MYB007	IHE45_14G071400	14	Detected	1.0689
+MYB	MYB060	IHE45_07G090300	7	Detected	0.8145
+MYB	MYB040	IHE45_05G024100	5	Detected	0.5460
+MYB	AT3G09370.1_At3R_MYB3	IHE45_12G088300	12	Detected	0.0480
+MYB	MYB123	IHE45_18G090200	18	Detected	0.0065
+MYB	AT1G09770_AtCDC5	IHE45_05G198700	5	Detected	-0.0791
+MYB	AT4G32730.1_At3R_MYB1	IHE45_17G079700	17	Detected	-0.2428
+MYB	MYB065	IHE45_09G046300	9	Detected	-0.5061
+MYB	MYB056	IHE45_12G055600	12	Detected	-0.5089
+MYB	MYB032	IHE45_11G046900	11	Detected	-0.5284
+MYB	MYB124	IHE45_18G068200	18	Detected	-0.5531
+MYB	MYB055	IHE45_12G000900	12	Detected	-0.6631
+MYB	MYB015	IHE45_01G003300	1	Detected	-0.6901
+MYB	AT3G18100_At4R	IHE45_15G042800	15	Detected	-0.7477
+MYB	MYB106	IHE45_19G022400	19	Detected	-0.8305
+MYB	MYB043	IHE45_19G046400	19	Detected	-1.0142
+MYB	MYB084	IHE45_15G031800	15	Detected	-1.3402
+MYB	MYB017	IHE45_14G021700	14	Detected	-1.4142
+MYB	MYB046	IHE45_13G043100	13	Detected	-1.5752
+MYB	MYB093	IHE45_05G207500	5	Detected	-1.6281
+MYB	MYB069	IHE45_04G029900	4	Detected	-1.7694
+MYB	MYB012	IHE45_07G021600	7	Detected	-2.0439
+MYB	MYB081	IHE45_08G144800	8	Detected	-2.1373
+MYB	MYB038	IHE45_01G034600	1	Detected	-2.2697
+MYB	MYB067	IHE45_08G139500	8	Detected	-2.3234
+MYB	MYB049	IHE45_15G126500	15	Detected	-2.5028
+MYB	MYB052	IHE45_18G058600	18	Detected	-2.5693
+MYB	MYB112	IHE45_07G010400	7	Detected	-2.8169
+MYB	MYB005	IHE45_15G089800	15	Detected	-2.9186
+MYB	MYB037	IHE45_02G052000	2	Detected	-2.9497
+MYB	MYB026	IHE45_20G047900	20	Not detected	NA
+MYB	MYB031	IHE45_05G217500	5	Not detected	NA
+MYB	MYB035	IHE45_07G100400	7	Not detected	NA
+MYB	MYB042	IHE45_01G079200	1	Not detected	NA
+MYB	MYB045	IHE45_02G075100	2	Not detected	NA
+MYB	MYB057	IHE45_20G033100	20	Not detected	NA
+MYB	MYB071	IHE45_02G082200	2	Not detected	NA
+MYB	MYB072	IHE45_08G024000	8	Not detected	NA
+MYB	MYB080	IHE45_08G061500	8	Not detected	NA
+MYB	MYB103	IHE45_11G008100	11	Not detected	NA
+MYB	MYB107	IHE45_01G093600	1	Not detected	NA
+bHLH	AtbHLH115	IHE45_15G119200	15	Detected	1.3334
+bHLH	JAM3	IHE45_20G073200	20	Detected	1.2201
+bHLH	PAR1	IHE45_20G039600	20	Detected	1.1981
+bHLH	BPEUB/BPEP/ZCW32/BPE	IHE45_15G093400	15	Detected	1.0985
+bHLH	PIF8/UNE10	IHE45_04G179900	4	Detected	1.0646
+bHLH	SAC51	IHE45_18G014900	18	Detected	0.9647
+bHLH	BIM1	IHE45_12G065000	12	Detected	0.9201
+bHLH	ATMYC1	IHE45_14G025100	14	Detected	0.9005
+bHLH	CITF1	IHE45_17G107800	17	Detected	0.7945
+bHLH	AtbHLH048	IHE45_16G091600	16	Detected	0.7691
+bHLH	LRL3/DROP3	IHE45_08G109200	8	Detected	0.7067
+bHLH	ICE1/SCREAM	IHE45_05G175300	5	Detected	0.7067
+bHLH	BIM2	IHE45_05G223600	5	Detected	0.6950
+bHLH	MYC67	IHE45_19G083900	19	Detected	0.6838
+bHLH	PFA3	IHE45_05G124800	5	Detected	0.6821
+bHLH	FBH3/CFLAP1/AKS1	IHE45_03G088500	3	Detected	0.5826
+bHLH	MYC4	IHE45_04G164700	4	Detected	0.5792
+bHLH	PIF7	IHE45_16G031100	16	Detected	0.5003
+bHLH	PFB2	IHE45_15G059700	15	Detected	0.4050
+bHLH	PIF4/SRL2	IHE45_08G026800	8	Detected	0.3966
+bHLH	AtbHLH061	IHE45_11G054600	11	Detected	0.3264
+bHLH	PIF3/PAP3/POC1	IHE45_07G002800	7	Detected	0.2523
+bHLH	UPB1	IHE45_03G019400	3	Detected	0.2422
+bHLH	FBH1/ATCFL1/CFLAP2	IHE45_04G065200	4	Detected	0.2145
+bHLH	AtbHLH129	IHE45_05G039300	5	Detected	0.1926
+bHLH	PIF1	IHE45_03G043800	3	Detected	0.1882
+bHLH	LHW	IHE45_05G011100	5	Detected	0.0830
+bHLH	PYE	IHE45_05G212800	5	Detected	-0.0101
+bHLH	BRI1/BS1/PRE3/TMO7	IHE45_05G213600	5	Detected	-0.0931
+bHLH	LHL3/FST/LL1	IHE45_04G133200	4	Detected	-0.1718
+bHLH	IDT1	IHE45_01G046100	1	Detected	-0.1812
+bHLH	STC8	IHE45_09G024800	9	Detected	-0.2233
+bHLH	URI	IHE45_14G142700	14	Detected	-0.3767
+bHLH	MUTE	IHE45_06G046500	6	Detected	-0.4053
+bHLH	CKG	IHE45_10G030100	10	Detected	-0.4322
+bHLH	AtbHLH014	IHE45_04G124600	4	Detected	-0.6376
+bHLH	PFA4	IHE45_15G122000	15	Detected	-0.6529
+bHLH	AIF2/RITF1	IHE45_05G127300	5	Detected	-0.6779
+bHLH	TMO5/ATAIG1	IHE45_06G078200	6	Detected	-0.8269
+bHLH	FMA	IHE45_10G036500	10	Detected	-0.9234
+bHLH	SPCH	IHE45_20G066800	20	Detected	-1.0768
+bHLH	BEE1	IHE45_17G090600	17	Detected	-1.2630
+bHLH	CIB5	IHE45_08G069300	8	Detected	-1.3019
+bHLH	LRL1/DROP1	IHE45_07G054700	7	Detected	-1.3623
+bHLH	PFA1	IHE45_19G087500	19	Detected	-1.5258
+bHLH	CES	IHE45_05G134000	5	Detected	-1.6383
+bHLH	HEC2	IHE45_19G157700	19	Detected	-2.2395
+bHLH	AtbHLH091	IHE45_16G005300	16	Detected	-2.3739
+bHLH	BEE2	IHE45_17G111300	17	Detected	-2.4163
+bHLH	RSL2	IHE45_08G012600	8	Detected	-2.6700
+bHLH	TT8	IHE45_19G165800	19	Detected	-2.8700
+bHLH	AMS	IHE45_11G044400	11	Not detected	NA
+bHLH	AtbHLH101	IHE45_12G032900	12	Not detected	NA
+bHLH	DYT1	IHE45_15G121000	15	Not detected	NA
+bHLH	FIT1	IHE45_05G163200	5	Not detected	NA
+bHLH	HEC3	IHE45_14G077900	14	Not detected	NA
+bHLH	NAI1	IHE45_02G008800	2	Not detected	NA
+bHLH	RGE1/ZOU	IHE45_05G028300	5	Not detected	NA
+bHLH	RSL1	IHE45_17G103300	17	Not detected	NA
+bHLH	RSL4	IHE45_20G071400	20	Not detected	NA

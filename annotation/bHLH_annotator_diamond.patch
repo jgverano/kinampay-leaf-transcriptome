@@ -1,0 +1,126 @@
+diff --git a/bHLH_annotator.py b/bHLH_annotator.py
+index e3ca0d6..35a642e 100644
+--- a/bHLH_annotator.py
++++ b/bHLH_annotator.py
+@@ -26,7 +26,7 @@ __usage__ = """
+                     --info <PATH_TO_CSV_DEFINITION_FILE> | --baits <PATH_TO_BAIT_FILE> --baitsinfo <PATH_TO_BAITS_INFO_FILE>
+                     
+                     optional:
+-                    --search <INITIAL_SEARCH_TOOL>(blast|hmmer)[blast]
++                    --search <INITIAL_SEARCH_TOOL>(blast|diamond|hmmer)[blast]
+                     --mode_aln <ALIGNMENT_TOOL>(muscle|maddt)[muscle]
+                     --mode_tree <TREE_TOOL>(fasttree|raxml)[fasttree]
+                     --name <STRING_USED_AS_PREFIX_IN_FILENAMES>                   
+@@ -40,6 +40,7 @@ __usage__ = """
+                     --cpur <CPUs_TO_USE_FOR_RAxML>[cpu]
+                                                                                 
+                     --blastp <PATH_TO_AND_INCLUDING_BINARY>[blastp]
++                    --diamond <PATH_TO_DIAMOND_BINARY>[diamond]
+                     --hmmsearch <PATH_TO_HMMSEARCH>[hmmsearch]
+                     --makeblastdb <PATH_TO_AND_INCLUDING_BINARY>[makeblastdb]
+                     --mafft <PATH_TO_MAFFT>[raxml]              
+@@ -394,7 +395,7 @@ def md5_calculator( input_file ):
+ 
+ 
+ def generate_documentation_file(doc_file,fam_bait_seq_file_all ,fam_bait_seq_file, fam_info_file, fam_hmm_motif, fam_ath_file, motifs_file ,output_folder, raw_subject_file,
+-                                search, mode_aln, mode_tree, blastp, makeblastdb, hmmsearch, cpumax ,cpub, cpur, mafft, muscle, raxml, fasttree, ref_file,
++                                search, mode_aln, mode_tree, blastp, makeblastdb, diamond, hmmsearch, cpumax ,cpub, cpur, mafft, muscle, raxml, fasttree, ref_file,
+                                 bitscore_cutoff_p, similarity_cutoff_p, possibility_cutoff_p, length_cutoff_p, cds_input, 
+                                 min_score_cutoff, neighbour_cutoff, mean_factor_cutoff, min_neighbour_cutoff, dist_cutoff_factorB, fam,
+                                 filter_domain, parallel_mode, num_process_candidates, name, keepnames, collapse):
+@@ -452,6 +453,7 @@ def generate_documentation_file(doc_file,fam_bait_seq_file_all ,fam_bait_seq_fil
+         # --- paths to tools --- #
+         out.write( "blastp path: " + blastp + "\n" )
+         out.write( "makeblastdb path: " + makeblastdb + "\n" )
++        out.write( "diamond path: " + diamond + "\n" )
+         out.write( "hmmsearch path: " + hmmsearch + "\n" )
+         out.write( "mafft tool path: " + mafft + "\n" )
+         out.write( "muscle tool path: " + muscle + "\n" )
+@@ -628,7 +630,7 @@ def tree_constructor( X_aln_input_file, X_aln_file, X_cln_aln_file, X_bait_seq_f
+         if mode_aln == "mafft":
+             p = subprocess.Popen( args= mafft + " --quiet --thread " + str(cpur) + " " + X_aln_input_file + " > " + X_aln_file, shell=True )     
+         else:
+-            p = subprocess.Popen(args = muscle + " -align " + X_aln_input_file + " -output " + X_aln_file  + " -threads " + str(cpur), shell=True)
++            p = subprocess.Popen(args = muscle + " -super5 " + X_aln_input_file + " -output " + X_aln_file  + " -threads " + str(cpur), shell=True)
+         p.communicate()
+                
+     if not os.path.isfile( X_cln_aln_file ):
+@@ -700,7 +702,7 @@ def parallel_tree_constructor( num_process_candidates, tree_output_folder,range_
+                 p = subprocess.Popen( args= mafft + " --quiet --thread " + str(cpu_par) + " " + aln_input + " > " + aln, shell=True )     
+                 processes.append(p)
+             else:
+-                p = subprocess.Popen(args = muscle + " -align " + aln_input + " -output " + aln  + " -threads " + str(cpu_par), shell=True)
++                p = subprocess.Popen(args = muscle + " -super5 " + aln_input + " -output " + aln  + " -threads " + str(cpu_par), shell=True)
+                 processes.append(p)                            
+             cpu_use += cpu_par 
+     [p.wait() for p in processes]# -> all processes parallel
+@@ -1111,7 +1113,7 @@ def main( arguments ):
+     # --- Search options --- # 
+     if "--search" in arguments:
+         search = arguments[ arguments.index("--search")+1 ]
+-        if search not in [ "blast", "hmmer" ]:
++        if search not in [ "blast", "diamond", "hmmer" ]:
+             search = "blast"
+     else:
+         search = "blast"   
+@@ -1173,6 +1175,10 @@ def main( arguments ):
+         makeblastdb = arguments[ arguments.index("--makeblastdb")+1 ]
+     else:
+         makeblastdb = "makeblastdb"
++    if "--diamond" in arguments:
++        diamond = arguments[ arguments.index("--diamond")+1 ]
++    else:
++        diamond = "diamond"
+     if "--hmmsearch" in arguments:
+         hmmsearch = arguments[ arguments.index("--hmmsearch")+1 ]
+     else:
+@@ -1367,7 +1373,7 @@ def main( arguments ):
+             os.makedirs( result_folder )           
+         doc_file = result_folder + name + "00_documentation.txt"           
+         generate_documentation_file(doc_file, fam_bait_seq_file_all, fam_bait_seq_file, fam_info_file, fam_bait_hmm, fam_ath_file, motif_file, job_output_folder, raw_subject_file,
+-                                    search, mode_aln ,mode_tree, blastp, makeblastdb,hmmsearch, cpu_max ,cpub, cpur, mafft, muscle,raxml, fasttree, ref_file,
++                                    search, mode_aln ,mode_tree, blastp, makeblastdb, diamond, hmmsearch, cpu_max ,cpub, cpur, mafft, muscle,raxml, fasttree, ref_file,
+                                     bitscore_p, similarity_cutoff_p, possibility_cutoff_p, length_cutoff_p, cds_input,
+                                     min_score_cutoff,neighbour_cutoff, mean_factor_cutoff, min_neighbour_cutoff, dist_cutoff_factorB, fam,
+                                     candidates_domain_filter, parallel_mode, num_process_candidates, name, trim_names, collapse_mode)        
+@@ -1382,16 +1388,23 @@ def main( arguments ):
+                 blast_db = job_output_folder + "01_blastdb"
+                 p = subprocess.Popen( args= makeblastdb + " -in " + subject_file + " -out " + blast_db + " -dbtype prot", shell=True )
+                 p.communicate()
+-                
++
+                 p = subprocess.Popen( args= blastp + " -query " + fam_bait_seq_file_all + " -db " + blast_db + " -out " + seq_search_result_file + " -outfmt 6 -evalue 0.001 -num_threads " + str( cpub ), shell=True )
+                 p.communicate()
+-            else:                          
++            elif search == "diamond":
++                diamond_db = job_output_folder + "01_diamond_db"
++                p = subprocess.Popen( args= diamond + " makedb --in " + subject_file + " --db " + diamond_db, shell=True )
++                p.communicate()
++
++                p = subprocess.Popen( args= diamond + " blastp --query " + fam_bait_seq_file_all + " --db " + diamond_db + " --out " + seq_search_result_file + " --outfmt 6 --evalue 0.001 --threads " + str( cpub ), shell=True )
++                p.communicate()
++            else:  # hmmer
+                 p = subprocess.Popen( args= hmmsearch + " --tblout " + seq_search_result_file + " " + fam_bait_hmm + " " + subject_file + " > " + job_output_folder+"01_hmmsearch_waste.txt", shell=True )
+                 p.communicate()
+         
+-        if search == "blast":
+-            seq_search_results = load_BLAST_results( seq_search_result_file, similarity_cutoff_p, possibility_cutoff_p, length_cutoff_p ,bitscore_p)    #load valid BLASTp results           
+-        else:
++        if search == "blast" or search == "diamond":
++            seq_search_results = load_BLAST_results( seq_search_result_file, similarity_cutoff_p, possibility_cutoff_p, length_cutoff_p ,bitscore_p)    #load valid BLASTp/DIAMOND results
++        else:  # hmmer
+             seq_search_results = load_hmmsearch_results( seq_search_result_file )    #load valid hmmsearch results
+         
+         subject_sequences = load_sequences( subject_file )
+diff --git a/environment.yml b/environment.yml
+index b9de7f0..9479416 100644
+--- a/environment.yml
++++ b/environment.yml
+@@ -1,7 +1,6 @@
+ name: bhlh_annotator
+ channels:
+   - bioconda
+-  - defaults
+ dependencies:
+   - blast
+   - dendropy
